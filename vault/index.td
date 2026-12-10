@@ -1,4 +1,4 @@
 
 Welcome to Starfall Meadow.
 
-[[directory-index]]
+[[[directory-index]]]

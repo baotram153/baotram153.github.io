@@ -69,4 +69,4 @@ IELTS preparation journey covering vocabulary by topic, speaking practice questi
 
 ## Daily notes
 
-[[directory-index {path="daily-notes"}]]
+[[[directory-index {path="daily-notes"}]]]

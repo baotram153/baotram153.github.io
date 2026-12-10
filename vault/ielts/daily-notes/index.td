@@ -2,4 +2,4 @@
 _label: 'Daily Notes'
 ---
 
-[[directory-index]]
+[[[directory-index]]]
